@@ -37,14 +37,6 @@ export default function SiteContactFooter() {
         </div>
         <div className="footer-bottom">
           <p className="copyright-text">&copy; 2026 Capital City Food Carts. Madison, WI.</p>
-          <a
-            className="footer-credit-link"
-            href="https://github.com/ariavhayempour/capital_city_food_carts"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            GitHub - Ariav Hayempour :)
-          </a>
           <p className="footer-made-with">Made with ❤️ and 🧀</p>
         </div>
       </div>
